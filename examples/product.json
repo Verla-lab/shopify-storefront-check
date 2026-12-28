@@ -1,0 +1,13 @@
+{
+  "id": 880,
+  "handle": "studio-tee",
+  "price": 2500,
+  "available": true,
+  "variants": [
+    {"id": 103, "title": "Blue / S", "price": 2800, "available": false},
+    {"id": 101, "title": "White / S", "price": 2500, "available": true},
+    {"id": 102, "title": "White / M", "price": 2900, "available": true},
+    {"id": 105, "title": "Green / S", "price": 3000, "available": true},
+    {"id": 106, "title": "Green / M", "price": 3000}
+  ]
+}

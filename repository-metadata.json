@@ -1,0 +1,18 @@
+{
+  "slug": "shopify-storefront-check",
+  "proposed_owner": "Verla-lab",
+  "title": "How to Check Shopify Variant Prices and Availability with Python",
+  "description": "Compare a launch CSV with a saved Shopify product JSON file in Python. Flag price differences, availability changes and missing variants offline.",
+  "topics": [
+    "shopify",
+    "python",
+    "ecommerce",
+    "csv",
+    "json",
+    "data-quality",
+    "product-catalog"
+  ],
+  "status": "engineering-review-pending",
+  "engineering_review": "pending",
+  "default_branch": "main"
+}

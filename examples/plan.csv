@@ -1,0 +1,6 @@
+product_id,variant_id,price,available
+880,101,2500,true
+880,102,2500,true
+880,103,2800,true
+880,104,2800,false
+880,106,3000,true

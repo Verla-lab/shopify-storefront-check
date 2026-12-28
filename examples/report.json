@@ -1,0 +1,50 @@
+[
+  {
+    "variant_id": "101",
+    "plan_price": 2500,
+    "site_price": 2500,
+    "plan_available": true,
+    "site_available": true,
+    "result": "match"
+  },
+  {
+    "variant_id": "102",
+    "plan_price": 2500,
+    "site_price": 2900,
+    "plan_available": true,
+    "site_available": true,
+    "result": "price_diff"
+  },
+  {
+    "variant_id": "103",
+    "plan_price": 2800,
+    "site_price": 2800,
+    "plan_available": true,
+    "site_available": false,
+    "result": "available_diff"
+  },
+  {
+    "variant_id": "104",
+    "plan_price": 2800,
+    "site_price": null,
+    "plan_available": false,
+    "site_available": null,
+    "result": "not_in_snapshot"
+  },
+  {
+    "variant_id": "105",
+    "plan_price": null,
+    "site_price": 3000,
+    "plan_available": null,
+    "site_available": true,
+    "result": "unplanned"
+  },
+  {
+    "variant_id": "106",
+    "plan_price": 3000,
+    "site_price": 3000,
+    "plan_available": true,
+    "site_available": null,
+    "result": "unknown_available"
+  }
+]
